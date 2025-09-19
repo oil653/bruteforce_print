@@ -2,23 +2,23 @@
 
 The text will "spin" until it reaches the correct character.
 
-Note: On some less advances terminals this rapid printing then deleting character may look sloow, killing the illusion.
+Note: On some less advanced terminals, this rapid printing then deleting of characters may look slow, killing the illusion.
 
 ## Flags
 -t ns      Specify the time that the program waits before changing a character.  
--n         If used most new characters will open a new line (exception is space and writemarks like , or !).  
+-n         If used, most new characters will start a new line (exceptions are space and punctuations like , or !).  
 -h         Prints the help that says almost exactly this.  
 
 
 ## How to build
-clone the repo and run build.sh 
+Clone the repo and run build.sh
 ```
 git clone --depth 1 https://github.com/oil653/bruteforce_print
 cd ./bruteforce_print
 ./build.sh
 ```
 
-or build manually
+...or build manually
 ```
 git clone --depth 1 https://github.com/oil653/bruteforce_print
 cd ./bruteforce_print
